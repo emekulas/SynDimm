@@ -5,7 +5,7 @@ Tüm ESP-IDF build çıktıları burada oluşur. `Code/` klasörüne hiçbir ür
 | Yol | İçerik |
 |---|---|
 | `HW/CMakeLists.txt` | Sarmalayıcı proje. Kaynakları `Code/HW` ve `Code/GUI`'den alır. |
-| `HW/build/` | idf.py çıktısı (bootloader, partition table, syndimm.bin, elf, map) |
+| `HW/build/` | idf.py çıktısı (bootloader, partition table, syndimm.bin, elf, map). |
 | `HW/sdkconfig` | Üretilen yapılandırma (git'e girmez) |
 | `HW/managed_components/` | Component manager indirmeleri (git'e girmez) |
 | `HW/dependencies.lock` | Bağımlılık sürüm kilidi (git'te tutulur) |
